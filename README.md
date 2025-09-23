@@ -1,27 +1,31 @@
-# 🚀 Udacity Bitcoin Nanodegree Program
+# Sol-Testing
 
-**Course Link:** [Blockchain Developer Nanodegree](https://www.udacity.com/course/blockchain-developer-nanodegree--nd1309)
+A testing environment for Solidity smart contracts with JavaScript integration. This repository combines Solidity smart contract development with a modern JavaScript testing framework.
 
----
+## Tech Stack
+- Solidity (Smart Contracts)
+- JavaScript (Testing Framework)
+- HTML/CSS (Interface Components)
 
-### 🎯 What I Learned
+## Project Structure
+This repository is structured to facilitate smart contract testing with:
+- Smart Contracts written in Solidity
+- JavaScript-based test suites
+- Web interface for interaction and visualization
 
-This comprehensive program took me deep into the world of blockchain technology, smart contracts, and decentralized applications (Dapps). I gained hands-on experience with:
+## Languages Distribution
+- JavaScript: 74.8%
+- Solidity: 22.8%
+- HTML: 1.9%
+- CSS: 0.5%
 
-- The fundamental concepts behind blockchain and its revolutionary impact  
-- Writing and deploying Ethereum smart contracts using Solidity  
-- Designing token economies and understanding token standards  
-- Building autonomous Dapps integrated with oracles for real-world data  
-- Architecting blockchain networks for scalability and security  
+## Features
+- Solidity smart contract testing environment
+- JavaScript integration for test automation
+- Web interface for contract interaction
+- Development and testing utilities
 
----
-
-### 🛠️ Projects I Built
-
-Throughout the course, I developed multiple real-world projects that solidified my skills, including:
-
-- **Private Blockchain Creation:** Designed and implemented a custom private blockchain from scratch  
-- **Star Notary Service:** Developed a decentralized application to register and trade stars as unique assets  
-- **Supply Chain Tracking Dapp:** Built an Ethereum-based app to track products transparently along supply chains  
-- **Flight Surety:** Created a decentralized insurance system for flight delays using smart contracts  
-- **Real Estate Marketplace (Capstone):** Delivered a full-stack Dapp for buying and selling real estate assets on the blockchain  
+## Getting Started
+1. Clone the repository
+```bash
+git clone https://github.com/0xRaiju/sol-testing.git
